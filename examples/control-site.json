@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "Контрольна сцена 4 × 4 м",
+  "area": {"width": 4, "depth": 4},
+  "cameras": [
+    {"id": "c1", "name": "Камера 1", "x": 0, "height": 1.15, "z": 3,
+     "yaw": 0, "tilt": 0, "axis": "horizontal", "fov": 120,
+     "width": 640, "pixelsY": 480, "range": 8, "color": "#178278"},
+    {"id": "c2", "name": "Камера 2", "x": 0, "height": 1.15, "z": -3,
+     "yaw": 180, "tilt": 0, "axis": "horizontal", "fov": 120,
+     "width": 640, "pixelsY": 480, "range": 8, "color": "#2463ac"}
+  ],
+  "items": [
+    {"id": "w1", "name": "Стіна", "kind": "wall", "role": "wall",
+     "x": 0, "y": 0, "z": 0, "width": 4, "height": 2,
+     "depth": 0.2, "yaw": 0, "color": "#777777"}
+  ]
+}
